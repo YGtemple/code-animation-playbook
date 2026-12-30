@@ -28,6 +28,6 @@
 
 ## 参考与许可
 
-仓库内随附字体的来源与许可见 fonts/LICENSES.md。
+配套字体的作者和许可见[字体来源清单](fonts/LICENSES.md)。
 
 许可文件：[LICENSE](LICENSE)。
